@@ -31,9 +31,9 @@ This repository contains my C++ studies, programming exercises, coding challenge
   - [x] Conditional statements (if, else if, else)
   - [x] Switch statements
   - [x] For loops
-  - [ ] While loops
-  - [ ] Do-while loops
-  - [ ] Break and continue
+  - [x] While loops
+  - [x] Do-while loops
+  - [x] Break and continue
   
   ### Functions
   
