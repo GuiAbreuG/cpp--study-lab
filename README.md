@@ -39,7 +39,7 @@ This repository contains my C++ studies, programming exercises, coding challenge
   
   - [x] Function declarations and definitions
   - [x] Parameters and return values
-  - [ ] Function overloading
+  - [x] Function overloading
   - [ ] Scope and lifetime
   - [ ] Recursion
   
