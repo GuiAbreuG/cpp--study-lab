@@ -41,7 +41,7 @@ This repository contains my C++ studies, programming exercises, coding challenge
   - [x] Parameters and return values
   - [x] Function overloading
   - [x] Scope and lifetime
-  - [ ] Recursion
+  - [x] Recursion
   
   ### Arrays and Strings
   
