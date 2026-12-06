@@ -46,7 +46,7 @@ This repository contains my C++ studies, programming exercises, coding challenge
   ### Arrays and Strings
   
   - [x] Arrays
-  - [ ] Multidimensional arrays
+  - [x] Multidimensional arrays
   - [ ] Strings
   - [ ] Vectors
   - [ ] Basic searching and sorting
